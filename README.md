@@ -5,7 +5,7 @@ sensor kekeruhan ke air akuarium dan membaca kekeruhannya dalam NTU —
 kalau air melewati 50 NTU, relay menyalakan pompa filter 5 V sendiri
 sampai air kembali jernih (di bawah 35 NTU), tanpa kamu sentuh.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/BRt76DLBl1g
 
 ## Cara kerja
 
